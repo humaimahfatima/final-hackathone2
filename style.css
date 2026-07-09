@@ -1,0 +1,20 @@
+:root {
+    --primary :  #75BF7A;
+}
+.bg-green{
+    background:#75BF7A;
+}
+
+.para{
+    color: #9E9DA2;
+}
+@font-face {
+    font-family: Gilroy;
+    src: url(fonts/Glory-Medium.ttf);
+}
+.font{
+    font-family: Gilroy;
+}
+.text-green{
+    color: #75BF7A;;
+}
